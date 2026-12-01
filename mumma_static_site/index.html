@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#fff1f4" name="theme-color"/>
+<title>Happy Birthday Mumma ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Caveat:wght@500;600;700&display=swap');
+:root{--pink:#f4a9bd;--rose:#d97898;--lav:#dcd4f4;--cream:#fffaf2;--ink:#594651;--muted:#8d7882;--white:#fff;--shadow:0 18px 50px #9a6b7a1c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}button,input,textarea{font:inherit}button{cursor:pointer;border:0}.serif{font-family:'Playfair Display',serif}.script{font-family:'Caveat',cursive}
+#welcome{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,#f9dce5 0,transparent 30%),radial-gradient(circle at 85% 75%,#e8e0fb 0,transparent 32%),linear-gradient(135deg,#fff8f2,#fff0f5 55%,#f4efff)}
+.welcome-card{max-width:700px;position:relative;z-index:2;padding:clamp(30px,7vw,68px);border:1px solid #fff9;border-radius:34px;background:#ffffffb8;backdrop-filter:blur(12px);box-shadow:var(--shadow)}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:var(--rose);font-weight:700}.welcome-card h1{font:600 clamp(2.8rem,8vw,5.6rem)/1.08 'Playfair Display',serif;margin:18px 0;color:#9b5d76}.welcome-card p{color:var(--muted);font-size:1.06rem;line-height:1.8}.big-heart{font-size:3.4rem;display:inline-block;animation:heartbeat 1.5s infinite}.primary{background:linear-gradient(110deg,#d77e9c,#ad8bd5);color:white;padding:15px 27px;border-radius:99px;box-shadow:0 10px 24px #cb8cae55;font-weight:700;transition:.25s}.primary:hover{transform:translateY(-3px);box-shadow:0 14px 28px #cb8cae66}.float{position:absolute;opacity:.7;animation:float 7s ease-in-out infinite;font-size:clamp(20px,4vw,38px)}.f1{top:10%;left:9%}.f2{top:17%;right:10%;animation-delay:1s}.f3{bottom:12%;left:13%;animation-delay:2s}.f4{bottom:15%;right:13%;animation-delay:3s}
+@keyframes heartbeat{50%{transform:scale(1.18)}}@keyframes float{50%{transform:translateY(-24px) rotate(12deg)}}@keyframes rise{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+#site{display:none;animation:fade .8s ease}.topbar{position:sticky;top:0;z-index:10;background:#fffaf2eF;backdrop-filter:blur(14px);border-bottom:1px solid #f1e5e9;padding:12px clamp(16px,5vw,60px);display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font:600 1.35rem 'Playfair Display';color:#a45f7b}.topbar nav{display:flex;gap:18px;flex-wrap:wrap}.topbar a{color:#806a76;text-decoration:none;font-size:.86rem;font-weight:600}.topbar a:hover{color:#c36d91}.music-controls{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.music-btn{background:#f8e6ed;color:#a45f7b;border-radius:99px;padding:9px 13px;font-size:.82rem;font-weight:700}.youtube-panel{display:none;background:#fff;border:1px solid #f0dce5;border-radius:16px;padding:12px;box-shadow:var(--shadow);width:min(360px,calc(100vw - 32px));position:fixed;right:16px;top:78px;z-index:15}.youtube-panel.open{display:block;animation:fade .25s}.youtube-panel iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px}.youtube-panel p{font-size:.78rem;color:#8d7882;margin:8px 2px 0}
+section{padding:76px clamp(18px,7vw,100px)}.hero{text-align:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#fff0f4,#fff9f0 55%,#f1edff);padding-top:76px;padding-bottom:78px}.section-kicker{color:#c47b98;text-transform:uppercase;letter-spacing:.2em;font-size:.72rem;font-weight:700}.section-title{font:600 clamp(2rem,5vw,3.35rem) 'Playfair Display';margin:12px 0 16px;color:#86566d}.lead{max-width:680px;margin:0 auto;color:#806f79;line-height:1.9}.cake{font-size:clamp(5rem,12vw,8rem);margin:18px 0 6px;filter:drop-shadow(0 12px 12px #c8879940);animation:float 4s ease-in-out infinite}.hero h2{font:600 clamp(2.2rem,6vw,4rem) 'Playfair Display';color:#a15f7a;margin:12px 0}.hero .wish{max-width:670px;margin:0 auto;line-height:1.9;color:#806f79}.decor{position:absolute;font-size:2rem;animation:float 5s infinite}.d1{left:8%;top:20%}.d2{right:9%;top:24%;animation-delay:1s}.d3{left:14%;bottom:12%;animation-delay:2s}.d4{right:15%;bottom:12%;animation-delay:1.5s}
+.section-head{text-align:center;margin-bottom:35px}.section-head p{color:var(--muted);line-height:1.7}.gallery-wrap{max-width:1100px;margin:auto}.toolbar{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:26px}.soft-btn{background:#f6e7ee;color:#9b6079;padding:11px 17px;border-radius:99px;font-weight:700}.soft-btn.alt{background:#eee9fb;color:#8069a6}.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:19px}.photo-card{background:white;padding:10px 10px 15px;border-radius:14px;box-shadow:var(--shadow);transform:rotate(var(--tilt,0deg));transition:.25s;position:relative}.photo-card:hover{transform:translateY(-5px) rotate(0)}.photo-card img{width:100%;height:260px;object-fit:contain;border-radius:9px;background:#fdf7fa;display:block}.photo-card .caption{width:100%;border:0;outline:0;text-align:center;color:#806779;padding:12px 5px 3px;background:transparent;font-family:'Caveat',cursive;font-size:1.35rem}.photo-actions{display:flex;justify-content:center;gap:8px}.tiny{background:#f5edf1;color:#896778;border-radius:20px;padding:7px 11px;font-size:.76rem}.empty{grid-column:1/-1;text-align:center;padding:48px 20px;border:1px dashed #dfbdcc;border-radius:20px;color:#9b8190;background:#fff9}
+.letter-section{background:linear-gradient(130deg,#f5efff,#fff5f6)}.letter-area{max-width:800px;margin:auto;text-align:center}.envelope{width:190px;height:125px;margin:28px auto;position:relative;background:#e9c9d7;border-radius:9px;box-shadow:0 12px 25px #8e668033;cursor:pointer;display:grid;place-items:center;transition:.3s}.envelope:before{content:"";position:absolute;inset:0;background:#f5dce5;clip-path:polygon(0 0,50% 57%,100% 0);border-radius:9px 9px 0 0;z-index:1}.envelope span{font-size:2.8rem;z-index:2;position:relative}.envelope:hover{transform:translateY(-6px)}.letter-paper{display:none;text-align:left;background:#fffdf8;padding:clamp(22px,5vw,42px);border-radius:8px;box-shadow:var(--shadow);max-width:700px;margin:20px auto;border:1px solid #f2e4d7}.letter-paper.open{display:block;animation:fade .6s}.letter-paper h3{font:600 2rem 'Caveat';color:#a45f7b}.editable{width:100%;min-height:180px;resize:vertical;border:1px solid #ead9e0;border-radius:12px;background:#fffafc;padding:15px;color:#6e5964;line-height:1.8;outline-color:#d99bb2}.save-row{display:flex;justify-content:flex-end;gap:10px;margin-top:12px}.save{background:#9c759f;color:white;padding:10px 17px;border-radius:99px;font-weight:700}.reasons{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}.reason-card{min-height:170px;border-radius:20px;background:linear-gradient(145deg,#fff0f4,#f2edff);box-shadow:var(--shadow);padding:24px;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;cursor:pointer;transition:.25s}.reason-card:hover{transform:translateY(-5px) rotate(-1deg)}.reason-card .heart{font-size:2.3rem}.reason-card p{font:600 1.35rem 'Caveat';color:#9b6079;margin:10px 0 0}.add-reason{max-width:650px;margin:25px auto 0;display:flex;gap:9px}.add-reason input{flex:1;min-width:0;border:1px solid #ead9e0;border-radius:99px;padding:12px 16px;outline-color:#d99bb2}
+.special{background:linear-gradient(135deg,#fff3e9,#f9eaf1);text-align:center}.special-box{max-width:850px;margin:auto;background:#ffffffb8;border:1px solid white;border-radius:28px;padding:clamp(25px,5vw,50px);box-shadow:var(--shadow)}.special-box blockquote{font:500 clamp(1.5rem,4vw,2.4rem)/1.5 'Playfair Display';color:#956079;margin:22px 0}.footer{text-align:center;padding:35px 15px;color:#a18491;font-size:.85rem}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#6f5867;color:white;padding:11px 18px;border-radius:99px;z-index:20;opacity:0;pointer-events:none;transition:.3s}.toast.show{opacity:1}.hidden{display:none!important}
+@media(max-width:700px){.topbar{align-items:flex-start;flex-wrap:wrap}.topbar nav{order:3;width:100%;overflow:auto;gap:14px;padding:4px 0}.topbar nav a{white-space:nowrap;font-size:.8rem}section{padding-top:55px;padding-bottom:55px}.photo-card img{height:240px}.add-reason{flex-direction:column}.add-reason button{align-self:center}}
+
+.letter-message{background:#fffafc;border:1px solid #ead9e0;border-radius:12px;padding:18px 22px;color:#6e5964;line-height:1.9;white-space:normal}
+.letter-message p{margin:0 0 16px}
+.letter-message p:last-child{margin-bottom:0}
+.photo-card .caption{display:block;margin:0}
+</style>
+</head>
+<body>
+  <audio id="birthdayMusic" loop>
+    <source src="music/birthday-song.mp3" type="audio/mpeg">
+</audio>
+<div id="welcome">
+<span class="float f1">🌸</span><span class="float f2">💗</span><span class="float f3">🌷</span><span class="float f4">✨</span>
+<div class="welcome-card">
+<div class="eyebrow">A little gift from my heart</div>
+<div class="big-heart">❤️</div>
+<h1>Happy Birthday Mumma</h1>
+<p>A little surprise made with lots of love, just for you.</p>
+<button class="primary" id="openBtn">Open Your Surprise 🎁</button>
+<p class="script" style="font-size:1.5rem;margin-bottom:0;color:#b17b91">Made with endless love, from your daughter</p>
+</div>
+</div>
+<div id="site">
+<header class="topbar">
+<div class="brand">For My Mumma <span>♡</span></div>
+<nav><a href="#celebrate">Birthday</a><a href="#memories">Memories</a><a href="#letter">My Letter</a><a href="#reasons">Why I Love You</a><a href="#message">A Message</a></nav>
+<div class="music-controls"><button class="music-btn" id="youtubeToggle" type="button">Happy Birthday Manu💖</button></div>
+</header>
+<section class="hero" id="celebrate">
+<span class="decor d1">🎈</span><span class="decor d2">🌸</span><span class="decor d3">💖</span><span class="decor d4">🎈</span>
+<div class="section-kicker">Today, and every day</div>
+<div class="cake">🎂</div>
+<h2>Today Is All About You, Mumma!</h2>
+<p class="wish" id="birthdayWish">Happy Birthday to the most wonderful Mumma! Thank you for filling my life with warmth, courage and unconditional love. I hope your day is as beautiful as the happiness you bring to everyone around you. You deserve all the love in the world. 🌷</p>
+
+</section>
+<section id="memories">
+<div class="section-head"><div class="section-kicker">Little pieces of forever</div><h2 class="section-title">Our Beautiful Memories 📸</h2><p>Every picture holds a moment. Every moment holds a little piece of my heart.</p></div>
+<div class="gallery-wrap">
+
+<div class="photo-grid" id="photoGrid"><article class="photo-card" style="--tilt: -1.1deg;"><img alt="mummy" src="images/memory-1.jpg"/><p class="caption">A beautiful memory with Mumma ❤️</p></article><article class="photo-card" style="--tilt: 1.1deg;"><img alt="mummy1" src="images/memory-2.jpg"/><p class="caption">Moments I will always cherish 🌷</p></article><article class="photo-card" style="--tilt: -1.1deg;"><img alt="mum" src="images/memory-3.jpg"/><p class="caption">My forever favourite person 💗</p></article></div>
+</div>
+</section>
+<section class="letter-section" id="letter">
+<div class="letter-area">
+<div class="section-kicker">A few words from my heart</div><h2 class="section-title">A Letter For You 💌</h2>
+<p class="lead">Some feelings are too big for an ordinary conversation. This little letter is just for you.</p>
+<div aria-label="Open letter" class="envelope" id="envelope" role="button" tabindex="0"><span>💌</span></div>
+<p class="script" style="font-size:1.35rem;color:#a97891">Tap the envelope to open your letter</p>
+<div class="letter-paper" id="letterPaper">
+<h3>My dearest Mumma,</h3>
+<div class="letter-message"><p>Dear Mumma,</p>
+  
+<p>मम्मा, तू फक्त माझी आई नाहीस, तर माझी सगळ्यात जवळची मैत्रीणसुद्धा आहेस. मी तुझ्याशी मनातलं सगळं अगदी हक्काने बोलू शकते. तुझ्यामुळेच माझं आयुष्य इतकं सुंदर आहे. ❤️</p>
+
+<p>तुझ्या वाढदिवशी देवाकडे एवढीच प्रार्थना आहे की तू नेहमी अशीच हसत राहावीस, आनंदी राहावीस आणि तुला आयुष्यात जे काही हवं आहे ते सगळं मिळावं.</p>
+
+<p>आम्हा तिघींच्या पाठीशी तू नेहमी खंबीरपणे उभी राहिलीस. प्रत्येक परिस्थितीत आमची साथ दिलीस. त्यासाठी तुझे कितीही आभार मानले तरी कमीच आहेत.</p>
+
+<p>आज मी जी काही आहे, ती तुझ्यामुळेच आहे. तू माझ्यासाठी जे काही केलं आहेस, त्याची परतफेड कधीच करू शकणार नाही.</p>
+
+<p>वाढदिवसाच्या मनापासून खूप खूप शुभेच्छा, मम्मा! अशीच कायम आनंदी राहा. तुझ्यावर खूप खूप प्रेम आहे! ❤️</p>
+</div>
+
+</div>
+ 
+
+</div>
+</div>
+</section>
+<section id="reasons">
+<div class="section-head"><div class="section-kicker">A thousand little reasons</div><h2 class="section-title">Reasons Why I Love You 💗</h2><p>Tap a heart to reveal one little reason. ❤️</p></div>
+<div class="reasons" id="reasonsGrid"><div class="reason-card" data-reason="Your hugs make everything feel better."><div class="heart">💗</div><p>Tap to reveal</p></div><div class="reason-card" data-reason="You believe in me, even when I doubt myself."><div class="heart">💗</div><p>Tap to reveal</p></div><div class="reason-card" data-reason="You make our house feel like home."><div class="heart">💗</div><p>Tap to reveal</p></div><div class="reason-card" data-reason="Your strength inspires me every day."><div class="heart">💗</div><p>Tap to reveal</p></div><div class="reason-card" data-reason="You love me in a million little ways."><div class="heart">💗</div><p>Tap to reveal</p></div></div>
+
+</section>
+<section class="special" id="message">
+<div class="special-box">
+<div class="section-kicker">One thing I want you to know</div><h2 class="section-title">A Special Birthday Message</h2>
+<blockquote id="specialText">“Thank you for everything, Mumma. Your love is my biggest strength. No matter how far I am, my heart is always with you. I love you so much! ❤️”</blockquote>
+
+
+</div>
+</section>
+<footer class="footer">Made with all my love, just for you, Mumma. ❤️<br/><span class="script" style="font-size:1.4rem">You are my forever home.</span></footer>
+</div>
+<div class="toast" id="toast">Saved with love ❤️</div>
+
+<script>
+function confetti(){
+  const chars=['💗','🌸','✨','🎉','🌷'];
+  for(let i=0;i<32;i++){
+    const s=document.createElement('span');
+    s.textContent=chars[Math.floor(Math.random()*chars.length)];
+    s.style.cssText=`position:fixed;z-index:30;left:${Math.random()*100}vw;bottom:-40px;font-size:${16+Math.random()*20}px;pointer-events:none;animation:rise ${4+Math.random()*3}s linear forwards`;
+    document.body.append(s);
+    setTimeout(()=>s.remove(),7500);
+  }
+}
+const openBtn = document.getElementById('openBtn');
+const birthdayMusic = document.getElementById('birthdayMusic');
+
+openBtn.onclick = async () => {
+
+    // Open the birthday website
+    document.getElementById('welcome').style.display = 'none';
+    document.getElementById('site').style.display = 'block';
+
+    // Start birthday music
+    try {
+        await birthdayMusic.play();
+    } catch (error) {
+        console.log("Music could not autoplay:", error);
+    }
+
+    // Birthday animation
+    confetti();
+
+    // Start from the top
+    window.scrollTo(0, 0);
+};
+document.getElementById('envelope').addEventListener('click',()=>{
+  document.getElementById('letterPaper').classList.toggle('open');
+});
+document.getElementById('envelope').addEventListener('keydown',e=>{
+  if(e.key==='Enter'||e.key===' '){
+    e.preventDefault();
+    document.getElementById('letterPaper').classList.toggle('open');
+  }
+});
+document.querySelectorAll('.reason-card').forEach(card=>{
+  card.addEventListener('click',()=>{
+    if(card.classList.contains('revealed')) return;
+    card.classList.add('revealed');
+    card.innerHTML='<div class="heart">💖</div>';
+    const p=document.createElement('p');
+    p.textContent=card.dataset.reason;
+    card.appendChild(p);
+  });
+});
+document.getElementById('youtubeToggle').addEventListener('click',()=>{
+  document.getElementById('youtubePanel').classList.toggle('open');
+});
+</script>
+</body></html>
